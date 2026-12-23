@@ -1,0 +1,18 @@
+# Only method sources and project metadata belong in this repository.
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/requirements.txt
+!/requirements-extraction.txt
+!/code/
+!/scripts/
+/code/*
+!/code/src/
+!/code/experiments/
+/code/src/*
+/code/experiments/*
+!/code/src/*.py
+!/code/experiments/*.py
+/scripts/*
+!/scripts/prepare_feature_cache.py

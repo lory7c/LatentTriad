@@ -1,0 +1,8 @@
+-r requirements.txt
+torch>=2.4
+transformers>=4.45
+accelerate>=0.34
+sentencepiece>=0.2
+protobuf>=4.25
+pandas>=2.1
+pyarrow>=15
