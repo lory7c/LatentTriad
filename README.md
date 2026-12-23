@@ -2,17 +2,11 @@
 
 **Pre-Action Risk Representations for Malicious Agent Skill Detection**
 
-Zhe Yu, Yi Liu, Ying Zhang, Simin Chen
-
-[Project page](https://lory7c.github.io/latenttriad/) | [MIT license](LICENSE)
+[MIT license](LICENSE)
 
 LatentTriad screens a multi-file agent skill in the context of a trusted task.
 It reads hidden states during one model prefill, before generating tokens or
 executing any skill code.
-
-This is a **method-only release**. Bring your own local checkpoint, skill
-packages, labels and splits. No datasets, sample identifiers, model weights,
-feature caches, predictions or experimental results are distributed here.
 
 ## Method
 
