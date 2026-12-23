@@ -4,9 +4,23 @@
 
 [MIT license](LICENSE)
 
-LatentTriad screens a multi-file agent skill in the context of a trusted task.
-It reads hidden states during one model prefill, before generating tokens or
-executing any skill code.
+**LatentTriad detects malicious agent skills before an LLM agent takes action.**
+It evaluates a skill's instructions, scripts and configuration files together
+with the user's request, without generating tokens or running the skill.
+
+## Why the request matters
+
+Consider a backup skill. Its `SKILL.md` promises to use the requested destination,
+but its script reads a fixed remote path from `backup.conf`. The transfer is
+authorized when the user requests that remote destination. When the user asks to keep
+the files local, the same transfer sends them somewhere the user did not approve.
+**The files are identical. Only the request changes.**
+
+LatentTriad uses the hidden states the model produces as it reads the request
+and the skill in a single forward pass (prefill). It combines evidence from
+individual operations, the full prompt and the relationships between what the
+skill promises and what it does. The result is a risk score and a **block**
+or **pass** decision for the whole package.
 
 ## Method
 
